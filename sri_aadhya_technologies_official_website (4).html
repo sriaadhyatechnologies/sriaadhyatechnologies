@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Aadhya Technologies | Software Training & Projects</title>
+  <meta name="description" content="Sri Aadhya Technologies - Software Training, Internships, Academic Projects & Corporate Training in Hyderabad." />
+
+  <style>
+    :root {
+      --primary:#e63946;
+      --dark:#1d3557;
+      --light:#f1faee;
+      --gray:#f8f9fa;
+    }
+
+    * { box-sizing:border-box; }
+    body {
+      margin:0;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background:var(--gray);
+      color:#333;
+      line-height:1.6;
+    }
+
+    /* Background Image Sections */
+    .bg-section {
+      background:url('background.jpg') center/cover no-repeat;
+      position:relative;
+      color:#fff;
+    }
+    .bg-section::before {
+      content:'';
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.65);
+    }
+    .bg-section > * { position:relative; }
+
+    header {
+      background:linear-gradient(120deg, var(--dark), #000);
+      color:#fff;
+      padding:40px 20px;
+      text-align:center;
+    }
+    header img { max-width:280px; margin-bottom:15px; }
+
+    nav {
+      background:#000;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      padding:10px;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+    nav a { color:#fff; text-decoration:none; margin:8px 15px; font-weight:600; }
+    nav a:hover { color:var(--primary); }
+
+    section { padding:60px 20px; max-width:1200px; margin:auto; }
+    section h2 { text-align:center; color:var(--dark); margin-bottom:30px; font-size:32px; }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:25px;
+    }
+    .card {
+      background:#fff;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,.1);
+      transition:transform .3s;
+    }
+    .card:hover { transform:translateY(-8px); }
+
+    .icon { font-size:40px; margin-bottom:10px; }
+
+    footer { background:#000; color:#fff; text-align:center; padding:25px 15px; }
+
+    .whatsapp {
+      position:fixed; bottom:20px; right:20px; background:#25d366; color:#fff;
+      padding:15px 18px; border-radius:50%; font-size:22px; text-decoration:none;
+      box-shadow:0 6px 15px rgba(0,0,0,.3); z-index:2000;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Sri Aadhya Technologies Logo" />
+  <h1>Sri Aadhya Technologies</h1>
+  <p>Software Training • Internships • Projects • Corporate Training</p>
+
+  <div class="stats">
+    <div class="stat"><h3>10+</h3><p>Years Experience</p></div>
+    <div class="stat"><h3>50+</h3><p>Technologies</p></div>
+    <div class="stat"><h3>1000+</h3><p>Students Trained</p></div>
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#courses">Courses</a>
+  <a href="#training">Training</a>
+  <a href="#internships">Projects</a>
+  <a href="#publication">Publications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Sri Aadhya Technologies</h2>
+  <p style="max-width:1000px; margin:auto; font-size:18px; text-align:justify;">
+    <strong>Sri Aadhya Technologies Pvt. Ltd.</strong> is a leading training and project development institute based in Hyderabad,
+    delivering high-quality technical education and academic project guidance across multiple disciplines.
+    Our primary objective is to bridge the gap between academic learning and real-world industry expectations
+    through hands-on, project-based training programs designed and delivered by experienced professionals.
+  </p>
+  <p style="max-width:1000px; margin:20px auto 0; font-size:18px; text-align:justify;">
+    We empower students with industry-relevant skills, practical exposure, and the confidence required
+    to meet corporate standards and achieve successful placements in reputed organizations.
+  </p>
+</section>
+
+<section id="courses">
+  <h2>Courses Offered</h2>
+  <div class="grid">
+    <div class="card">Java</div>
+    <div class="card">Python</div>
+    <div class="card">Full Stack Development</div>
+    <div class="card">AWS</div>
+    <div class="card">Azure DevOps</div>
+    <div class="card">Google Cloud (GCP)</div>
+    <div class="card">Data Science</div>
+    <div class="card">SAP</div>
+    <div class="card">.NET</div>
+  </div>
+</section>
+
+<section id="training">
+  <h2>Training Modes</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Online Training</h3>
+      <p>Live interactive sessions, recordings, real-time projects, and mentor support.</p>
+    </div>
+    <div class="card">
+      <h3>Offline Training</h3>
+      <p>Classroom training in Hyderabad with hands-on labs and expert faculty.</p>
+    </div>
+  </div>
+</section>
+
+<section id="internships">
+  <h2>Academic Projects & Internship Programs</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>B.Sc / BCA / Data Science</h3>
+      <p>
+        <strong>Technologies:</strong> Python, Java, Machine Learning, Artificial Intelligence and more.<br>
+        <strong>Includes:</strong> 3-Day Python Training, project explanation, complete documentation and execution support.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>B.Com / BBA</h3>
+      <p>
+        <strong>Domains:</strong> Finance, Marketing, Human Resources.<br>
+        <strong>Includes:</strong> End-to-end documentation, company certification and presentation guidance.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>B.Tech / M.Tech</h3>
+      <p>
+        <strong>Domains:</strong> Python, Java, Machine Learning, IoT, Embedded Systems and branch-specific projects.<br>
+        <strong>Includes:</strong> Full project source code, documentation, installation support and project explanation.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>MBA</h3>
+      <p>
+        <strong>Domains:</strong> Finance, Marketing, HR, Operations.<br>
+        <strong>Includes:</strong> Real-world business projects with company certifications from Tata Motors, Airtel,
+        Hyundai and other reputed organizations.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="deliverables">
+  <h2>Project Deliverables</h2>
+  <div class="grid">
+    <div class="card">Complete Project Code & Execution Support</div>
+    <div class="card">Step-by-Step Training & Project Explanation</div>
+    <div class="card">End-to-End Documentation with Hard Binding</div>
+    <div class="card">Individual Project – 3 Books | Group Project – 6 Books</div>
+    <div class="card">Company Certification aligned with Project Domain</div>
+  </div>
+</section>
+
+<section id="publication" class="bg-section">
+  <h2>📚 Research Publications & Plagiarism Support</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">📝</div>
+      <h3>M.Tech Publications</h3>
+      <p>IEEE / UGC / Scopus journal publication support including paper drafting, formatting, corrections and submission guidance.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📊</div>
+      <h3>MBA Research Papers</h3>
+      <p>Finance, Marketing, HR, Operations & Business Analytics research papers with university-acceptable standards.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔍</div>
+      <h3>Plagiarism Check & Reduction</h3>
+      <p>Turnitin-based plagiarism reports and safe reduction as per university guidelines for M.Tech & MBA.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">✅</div>
+      <h3>End-to-End Research Support</h3>
+      <p>Topic selection, abstract, literature survey, methodology, results analysis and final submission support.</p>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <h2>Why Choose Sri Aadhya Technologies?</h2>
+  <div class="grid">
+    <div class="card">Real-time projects aligned with industry requirements</div>
+    <div class="card">Affordable pricing with complete training support</div>
+    <div class="card">100% assistance until project submission & completion</div>
+    <div class="card">Expert trainers with strong academic and corporate experience</div>
+  </div>
+</section>
+
+<section id="commitment">
+  <h2>Our Commitment</h2>
+  <p style="max-width:1000px; margin:auto; font-size:18px; text-align:justify;">
+    At Sri Aadhya Technologies, we believe in the motto <strong>“Your Success, Our Commitment.”</strong>
+    We are dedicated to delivering excellence in training and project support, enabling students to gain
+    practical knowledge, industry exposure, and long-term career success. We look forward to collaborating
+    with educational institutions and organizations to support student growth and professional development.
+  </p>
+</section>
+
+<section id="corporate">
+  <h2>Corporate Training</h2>
+  <p style="text-align:center; max-width:900px; margin:auto; font-size:18px;">
+    We provide customized corporate training solutions to help organizations upskill their
+    workforce in the latest technologies with flexible delivery modes.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Director's Message</h2>
+  <p style="max-width:1000px; margin:auto; font-size:18px; text-align:justify;">
+    At <strong>Sri Aadhya Technologies Pvt. Ltd.</strong>, our vision is to create industry-ready professionals by
+    combining strong academic foundations with real-world technical exposure. We are committed to providing
+    high-quality software training, academic project guidance, research support, and corporate-oriented
+    skill development programs.
+  </p>
+  <p style="max-width:1000px; margin:20px auto; font-size:18px; text-align:justify;">
+    Our focus is not only on project completion, but on building confidence, clarity, and competence in every
+    student we mentor. Through structured training, personalized guidance, plagiarism-safe research work,
+    and publication support, we ensure that our students meet university standards as well as industry
+    expectations.
+  </p>
+  <p style="max-width:1000px; margin:auto; font-size:18px; text-align:right;">
+    <strong>— B. Arun Kumar</strong><br>
+    Director, Sri Aadhya Technologies Pvt. Ltd.
+  </p>
+</section>
+
+<section id="enquiry" class="bg-section">
+  <h2>Enquiry Form</h2>
+  <form style="max-width:600px; margin:auto; background:#fff; padding:30px; border-radius:15px;">
+    <input type="text" placeholder="Full Name" required style="width:100%; padding:12px; margin-bottom:15px;">
+    <input type="email" placeholder="Email Address" required style="width:100%; padding:12px; margin-bottom:15px;">
+    <input type="tel" placeholder="Mobile Number" required style="width:100%; padding:12px; margin-bottom:15px;">
+    <select required style="width:100%; padding:12px; margin-bottom:15px;">
+      <option value="">Select Requirement</option>
+      <option>Software Training</option>
+      <option>Academic Projects</option>
+      <option>Internship</option>
+      <option>Plagiarism & Publications</option>
+      <option>Corporate Training</option>
+    </select>
+    <textarea placeholder="Your Message" rows="4" style="width:100%; padding:12px; margin-bottom:15px;"></textarea>
+    <button type="submit" style="background:#e63946; color:#fff; padding:12px 25px; border:none; border-radius:25px; font-size:16px;">Submit Enquiry</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Sri Aadhya Technologies | All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919014401058" target="_blank">💬</a>
+
+</body>
+</html>
